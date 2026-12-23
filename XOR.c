@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    char message[] = "NUTU";
+    char message[] = "I am a human";
     int key = 42;
     
     printf("Coded:");
