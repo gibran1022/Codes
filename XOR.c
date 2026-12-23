@@ -7,7 +7,7 @@ int main(void) {
     printf("Coded:");
     for (int i = 0; message[i] != '\0'; i++) {
         message[i] = message[i] ^ key;
-        printf(" %d", (unsigned char)message[i]);
+        printf("%d", (unsigned char)message[i]);
     }
     
     // loop 1: print " %d" of message[i] ^ key
