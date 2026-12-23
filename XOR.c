@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main(void) {
-    char message[] = "I am a human";
+    char message[] = "CTF"FLAG_IS_COOL";
     int key = 42;
     
     printf("Coded:");
